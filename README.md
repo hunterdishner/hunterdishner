@@ -18,9 +18,11 @@ Most of my professional work is in private repositories.
 
 ## How I build
 
-I use AI agents with checks built in. One agent writes a failing test, another makes the change, and a separate reviewer compares the result with the ticket. Anything that can't be undone needs a person's approval.
+I run an orchestrator agent that delegates work and reviews the results. It has two agents argue for and against each pull request, then decides and delegates fixes. I run my agents in [Herdr](https://herdr.dev) every day.
 
-**Tools:** Go, Angular, TypeScript, React, C#/.NET, PostgreSQL, Redis, Google Cloud Spanner, Docker, Kubernetes, Azure, GitHub Actions, Grafana
+I've also built a workflow where one agent writes a failing test, another makes the change, and a separate reviewer compares the result with the ticket. Anything that can't be undone needs a person's approval.
+
+**Tools:** Go, Angular, TypeScript, React, C#/.NET, PostgreSQL, Redis, Google Cloud Spanner, Docker, Kubernetes, Azure, GitHub Actions, Grafana, Herdr
 
 ## Contact
 
